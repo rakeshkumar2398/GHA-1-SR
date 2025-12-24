@@ -1,0 +1,9 @@
+name: Selfhosted-runner
+on:
+  push:
+jobs:
+  self-hosted-1:
+    runs-on: self-hosted
+    steps:
+      - name: Print a message
+        run: echo "Hello welcome Amigos"
